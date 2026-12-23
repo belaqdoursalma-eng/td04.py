@@ -1,0 +1,12 @@
+# 1. Lecture des nombres
+A = int(input("Nombre de A : "))
+T = int(input("Nombre de T : "))
+G = int(input("Nombre de G : "))
+C = int(input("Nombre de C : "))
+
+# 2. Calcul : GC% = (G+C) / (A+T+G+C) * 100
+total = A + T + G + C
+pourcentage_GC = (G + C) / total * 100
+
+# 3. Affichage
+print("Le pourcentage de GC est :", pourcentage_GC, "%")

@@ -1,0 +1,9 @@
+#1. Saisie
+duree_minutes = int(input("Saisir la durée en minutes : "))
+
+# 2. Conversion
+heures = duree_minutes // 60 
+minutes = duree_minutes % 60 
+
+# 3. Affichage : ex: 135 = 2 heures et 15 minutes
+print(duree_minutes, "minutes =", heures, "heures et", minutes, "minutes")

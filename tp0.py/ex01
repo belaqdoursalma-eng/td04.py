@@ -1,0 +1,10 @@
+# 1. Saisie
+quantite = float(input("Saisir la quantité d'ADN (en ng) : "))
+volume = float(input("Saisir le volume de solution (en uL) : "))
+
+# 2. Calcul : C = Quantité / Volume
+concentration = quantite / volume
+
+# 3. Affichage
+print("La concentration est :", concentration, "ng/uL")
+
